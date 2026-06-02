@@ -1,0 +1,26 @@
+# Seguridad y credenciales
+config_keys.php
+# database.php
+.env
+.env.*
+# Dependencias
+vendor/
+# Logs y cache
+error_log
+*.log
+logs/
+cache/
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.swp
+# Archivos temporales
+*.pdf
+temp/
+uploads/
+# Sonarqube
+.scannerwork
